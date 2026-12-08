@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trivia Interactiva</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="contenedor-principal">
+    <section id="pantalla-inicio" class="tarjeta">
+      <h1>Trivia Interactiva</h1>
+      <p class="subtitulo">Pon a prueba tus conocimientos sobre módulos en JavaScript.</p>
+
+      <div class="instrucciones">
+        <h2>Instrucciones del juego</h2>
+        <ul>
+          <li>Lee cada pregunta y observa su valor en puntos antes de responder.</li>
+          <li>Selecciona una de las cuatro opciones disponibles para evaluar tu respuesta.</li>
+          <li>Solo las respuestas correctas suman puntos a tu puntuación total acumulada.</li>
+          <li>Al completar todas las preguntas verás tu puntaje final y total de aciertos.</li>
+        </ul>
+      </div>
+
+      <button id="btn-iniciar" type="button" class="btn-primario">Comenzar trivia</button>
+    </section>
+
+    <section id="pantalla-juego" class="tarjeta oculta">
+      <header class="barra-estado">
+        <span id="contador-pregunta">Pregunta 1 de 5</span>
+        <span id="valor-pregunta" class="etiqueta-puntos">Valor: 100 pts</span>
+        <span id="puntaje-acumulado" class="etiqueta-total">Puntaje total: 0 pts</span>
+      </header>
+
+      <h2 id="texto-pregunta" class="pregunta"></h2>
+      <div id="contenedor-opciones" class="opciones"></div>
+      <p id="retroalimentacion" class="retroalimentacion"></p>
+
+      <button id="btn-siguiente" type="button" class="btn-primario oculta">
+        Siguiente pregunta
+      </button>
+    </section>
+
+    <section id="pantalla-resultados" class="tarjeta oculta">
+      <h2>¡Trivia finalizada!</h2>
+      <p id="puntaje-final" class="puntaje-final">0 puntos</p>
+      <p id="aciertos-final" class="aciertos-final"></p>
+      <button id="btn-reiniciar" type="button" class="btn-primario">Jugar de nuevo</button>
+    </section>
+  </main>
+
+  <script type="module" src="./src/index.js"></script>
+</body>
+</html>
